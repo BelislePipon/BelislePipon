@@ -9,7 +9,7 @@ I'm a bioethicist and Assistant Professor of Health Ethics at Simon Fraser Unive
 
 **My lab, the alethics lab,** studies how AI systems behave once they meet real people and institutions, and what it takes to govern them well. Students interested in the ethics and governance of health AI, from undergraduate research to graduate studies, are welcome to write to me at jc_bp@sfu.ca.
 
-[Website](https://belislepipon.github.io) · [SFU profile](https://www.sfu.ca/fhs/about/people/profiles/jean-christophe-belisle-pipon.html) · [Google Scholar](https://scholar.google.com/citations?user=VbagsygAAAAJ) · [ORCID](https://orcid.org/0000-0002-8965-8153) · [LinkedIn](https://www.linkedin.com/in/belislepipon)
+[Website](https://belislepipon.com) · [SFU profile](https://www.sfu.ca/fhs/about/people/profiles/jean-christophe-belisle-pipon.html) · [Google Scholar](https://scholar.google.com/citations?user=VbagsygAAAAJ) · [ORCID](https://orcid.org/0000-0002-8965-8153) · [LinkedIn](https://www.linkedin.com/in/belislepipon)
 
 <details>
 <summary><b>Version française</b></summary>
@@ -26,6 +26,6 @@ Je suis bioéthicien et professeur adjoint en éthique de la santé à Simon Fra
 
 **Mon labo, l'alethics lab,** étudie comment les systèmes d'IA se comportent une fois au contact de vraies personnes et d'institutions, et ce qu'il faut pour bien les encadrer. Les étudiantes et étudiants qui s'intéressent à l'éthique et à la gouvernance de l'IA en santé, du premier cycle aux cycles supérieurs, peuvent m'écrire à jc_bp@sfu.ca.
 
-[Site web](https://belislepipon.github.io/fr/) · [Profil SFU](https://www.sfu.ca/fhs/about/people/profiles/jean-christophe-belisle-pipon.html) · [Google Scholar](https://scholar.google.com/citations?user=VbagsygAAAAJ) · [ORCID](https://orcid.org/0000-0002-8965-8153) · [LinkedIn](https://www.linkedin.com/in/belislepipon)
+[Site web](https://belislepipon.com/fr/) · [Profil SFU](https://www.sfu.ca/fhs/about/people/profiles/jean-christophe-belisle-pipon.html) · [Google Scholar](https://scholar.google.com/citations?user=VbagsygAAAAJ) · [ORCID](https://orcid.org/0000-0002-8965-8153) · [LinkedIn](https://www.linkedin.com/in/belislepipon)
 
 </details>
